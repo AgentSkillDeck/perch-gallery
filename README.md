@@ -2,6 +2,8 @@
 
 Community pets for [Perch](https://github.com/AgentSkillDeck/perch), the desktop pet that sits on your screen.
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/laxsociety)
+
 To browse them, open Perch, go to **Den › Gallery** and click **Browse pets**. Perch downloads nothing until you click. In kid-safe mode, a grown-up confirms first and only kid-safe pets are shown.
 
 Every pet here is free. Pet makers are credited by name in Perch.
