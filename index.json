@@ -1,4 +1,19 @@
 {
   "format": 1,
-  "packs": []
+  "packs": [
+    {
+      "id": "reindeer",
+      "name": "Comet the Reindeer",
+      "author": "Perch",
+      "authorUrl": "https://github.com/AgentSkillDeck",
+      "licence": "CC0-1.0",
+      "description": "A little reindeer with a glowing red nose and a jingle bell.",
+      "type": "gltf",
+      "kidSafe": true,
+      "preview": "https://raw.githubusercontent.com/AgentSkillDeck/perch-gallery/main/packs/reindeer/preview.png",
+      "download": "https://raw.githubusercontent.com/AgentSkillDeck/perch-gallery/main/packs/reindeer/reindeer.zip",
+      "sha256": "f43a6cc31102b1c243c9bb5bd209c8e9b7e01e905504074e137b45705e9e96fb",
+      "size": 65483
+    }
+  ]
 }
